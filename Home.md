@@ -1,1 +1,1 @@
-Welcome to the eberron wiki!
+- [Player Cheatsheet](https://github.com/clemsonmatt/eberron/wiki/Player-Cheatsheet)
