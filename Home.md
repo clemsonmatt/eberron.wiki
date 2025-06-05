@@ -1,1 +1,2 @@
-- [Player Cheatsheet](https://github.com/clemsonmatt/eberron/wiki/Player-Cheatsheet)
+- [Eberron world and history](https://github.com/clemsonmatt/eberron/wiki/Eberron-history-and-world)
+- [Dragonmarked houses](https://github.com/clemsonmatt/eberron/wiki/Dragonmarked-Houses)
